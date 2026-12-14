@@ -1,6 +1,6 @@
 # Recommend a model and effort, then let the user choose
 
-Used by the handoff of `commands/options.md`, once an option has been chosen.
+Used by the handoff of `commands/options.md`, once the user has picked an option.
 
 Based on Anthropic's model guidance for the Claude 5 family as of late 2026. Models, prices and
 defaults change; if a fact here looks outdated, say so.

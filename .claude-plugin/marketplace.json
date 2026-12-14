@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "alfy-options",
-      "description": "Rank 3–5 genuinely different options for an architectural or implementation decision, then hand the pick off to implement.",
+      "description": "Rank 2–5 genuinely different options for an architectural or implementation decision, then hand the pick off to implement.",
       "source": "./"
     }
   ]

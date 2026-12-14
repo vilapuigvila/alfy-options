@@ -1,6 +1,6 @@
 # alfy-options
 
-A Claude Code plugin for architectural and implementation decisions: it ranks 3–5 genuinely
+A Claude Code plugin for architectural and implementation decisions: it ranks 2–5 genuinely
 different options with a comparison table, recommends one, and then — if you want — hands the pick
 off to be implemented at the model and effort you choose.
 
@@ -11,27 +11,25 @@ off to be implemented at the model and effort you choose.
    testability) without changing any file.
 3. **Outputs** the decision in one sentence, a comparison table (Robustness, Cleanliness, Work, key
    trade-off), one sentence per option, and a `Recommended: Option N`.
-4. **Hands off.** Recommends a model and effort, asks what to do, and runs your pick — inline, or as
-   one subagent. Choosing "Stop here" ends with the analysis.
+4. **Hands off.** You pick an option (or "Stop here" to end with the analysis); it recommends a model
+   and effort for that option, asks you to choose, and runs it — inline, or as one subagent.
 
 ## Command
 
 ```
-/alfy-options:options [count] [opus|sonnet|fable] [--analysis-effort …] [--impl …] [--effort …]
+/alfy-options:options [count]
 ```
 
 | Argument | Meaning | Default |
 |---|---|---|
-| `count` | Number of options, clamped to 3–5 | 4 |
-| `opus` / `sonnet` / `fable` | Model that runs the analysis | `opus` |
-| `--analysis-effort low\|medium\|high\|xhigh` | Effort of the analysis only | `medium` |
-| `--impl opus\|sonnet\|fable` | Implementer model; skips that question | asked |
-| `--effort low\|medium\|high\|xhigh` | Implementer effort; skips that question | asked |
+| `count` | Number of options, clamped to 2–5 | 3 |
 
-Example: five options, analyzed on Sonnet, implemented on Opus at high effort:
+The analysis model (Opus 5.5, Sonnet 5.5 or Fable 5.2) and effort are asked at the start.
+
+Example: five options:
 
 ```
-/alfy-options:options 5 sonnet --impl opus --effort high
+/alfy-options:options 5
 ```
 
 Describe the decision in the conversation first (or reference the code involved).
