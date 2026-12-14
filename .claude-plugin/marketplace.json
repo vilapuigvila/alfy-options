@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "alfy-options",
+  "description": "Decision-options plugin for Claude Code",
+  "owner": {
+    "name": "alfy-options"
+  },
+  "plugins": [
+    {
+      "name": "alfy-options",
+      "description": "Rank 3–5 genuinely different options for an architectural or implementation decision, then hand the pick off to implement.",
+      "source": "./"
+    }
+  ]
+}
