@@ -1,8 +1,16 @@
 {
   "name": "alfy-options",
   "description": "Rank 2–5 genuinely different options for an architectural or implementation decision, with a comparison table, then hand the chosen one off for implementation.",
-  "version": "1.1.0",
-  "author": { "name": "alfy-options" },
+  "version": "1.1.1",
+  "author": {
+    "name": "alfy-options"
+  },
   "license": "MIT",
-  "keywords": ["options", "decision", "architecture", "trade-offs"]
+  "keywords": [
+    "options",
+    "decision",
+    "architecture",
+    "trade-offs"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
